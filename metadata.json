@@ -1,0 +1,8 @@
+{
+  "name": "Vespera Almanac",
+  "description": "An interactive celestial observatory and astrological relationship almanac revealing relationship status and compatibility from your name and date of birth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
